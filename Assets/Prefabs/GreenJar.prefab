@@ -109,7 +109,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DragDropSystem
   _rb: {fileID: 8139315052362189252}
   _col: {fileID: 1559653760828290372}
-  _speed: 4
+  _speed: 5
+  _lerpSpeed: 2
   _action:
     m_Name: Action
     m_Type: 0
@@ -131,6 +132,9 @@ MonoBehaviour:
   _ignoreWhileDragging:
     serializedVersion: 2
     m_Bits: 8
+  _soundCooldown: 0.3
+  _minImpactForce: 0.5
+  _maxImpactForce: 10
 --- !u!50 &8139315052362189252
 Rigidbody2D:
   serializedVersion: 5
