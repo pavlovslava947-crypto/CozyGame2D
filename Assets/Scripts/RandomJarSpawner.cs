@@ -34,6 +34,6 @@ public class RandomJarSpawner : MonoBehaviour
         if (index < 0 || index > _jars.Length) return;
 
         DragDropSystem newJar = Instantiate(_jars[index], _spawnPoint.position, Quaternion.identity);
-        newJar.transform.position = new Vector2(Random.Range(_leftBoundary, _rightBoundary), _spawnPoint.position.y);
+        newJar.transform.position = new Vector2(Random.Range((int)_leftBoundary, (int)_rightBoundary), _spawnPoint.position.y);
     }
 }
