@@ -47,9 +47,11 @@ public class DragDropSystem : MonoBehaviour
     {
         Vector2 targetWorldPoint = GetWorldMousePoint();
 
-        if (_col.OverlapPoint(targetWorldPoint)) 
+        if (_col.OverlapPoint(targetWorldPoint))
+        {
             _doMove = true;
-        _col.excludeLayers = _ignoreWhileDragging;
+            _col.excludeLayers = _ignoreWhileDragging;
+        }
     }
 
     private void OnCancel(InputAction.CallbackContext context)
