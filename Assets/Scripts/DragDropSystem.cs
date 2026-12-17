@@ -52,6 +52,7 @@ public class DragDropSystem : MonoBehaviour
             _doMove = true;
             _col.excludeLayers = _ignoreWhileDragging;
         }
+
     }
 
     private void OnCancel(InputAction.CallbackContext context)
@@ -62,7 +63,7 @@ public class DragDropSystem : MonoBehaviour
 
     private Vector2 GetWorldMousePoint()
     {
-        Vector2 screenPos = Mouse.current.position.ReadValue();
+        Vector2 screenPos = Pointer.current.position.ReadValue();
         return _cam.ScreenToWorldPoint(new Vector2(screenPos.x, screenPos.y));
     }
 }
